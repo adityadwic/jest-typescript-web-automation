@@ -139,6 +139,8 @@ A comprehensive, production-ready web automation testing framework built with Je
 
 ## 📊 Test Reporting
 
+<img width="1439" height="896" alt="allure-report-jest" src="https://github.com/user-attachments/assets/a792167a-3359-412e-9ca9-e7c9484a48aa" />
+
 The framework generates multiple types of reports:
 
 ### 1. **Custom HTML Dashboard**
